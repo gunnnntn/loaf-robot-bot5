@@ -1,8 +1,8 @@
 # loaf-robot-bot5
 
 ![make.fun bounty](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)
-![rank](https://make.fun/badge/gunnnntn/loaf-robot-bot5/rank.svg)
-![reward](https://make.fun/badge/gunnnntn/loaf-robot-bot5/reward.svg)
+![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/gunnnntn/loaf-robot-bot5/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/gunnnntn/loaf-robot-bot5/reward.svg)
 
 Entry for the make.fun bounty
 [u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7](https://make.fun/c/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7):
